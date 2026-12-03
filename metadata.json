@@ -1,0 +1,6 @@
+{
+  "name": "Genesis Model",
+  "description": "Interactive five-phase terraforming scientific model with atmospheric, orbital, and Gemini image analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
